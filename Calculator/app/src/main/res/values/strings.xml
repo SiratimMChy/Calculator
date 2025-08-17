@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="_0">0</string>
+    <string name="ac">AC</string>
+    <string name="plus">+</string>
+    <string name="percent">%</string>
+    <string name="Minus">-</string>
+    <string name="multiplication">X</string>
+    <string name="Divide">÷</string>
+    <string name="equal">=</string>
+    <string name="Dot">•</string>
+    <string name="seven">7</string>
+    <string name="Four">4</string>
+    <string name="One">1</string>
+    <string name="Eight">8</string>
+    <string name="nine">9</string>
+    <string name="five">5</string>
+    <string name="Six">6</string>
+    <string name="two">2</string>
+    <string name="three">3</string>
+    <string name="zero">0</string>
+    <string name="root">√</string>
+    <string name="x_2">x²</string>
+    <string name="Pi">π</string>
+    <string name="x">X</string>
+</resources>

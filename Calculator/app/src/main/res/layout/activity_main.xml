@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    tools:ignore="ExtraText">
+
+
+    <EditText
+        android:id="@+id/editTextText"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:ems="10"
+        android:gravity="bottom|right"
+        android:inputType="text"
+        android:text="@string/_0"
+        android:textColor="@color/white"
+        android:textSize="30pt"
+        tools:ignore="Autofill,LabelFor,RtlHardcoded" />
+
+   <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <Button
+                android:id="@+id/AC"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Operation"
+                android:paddingStart="10dp"
+                android:text="@string/ac"
+                android:textColor="@color/Orange"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+
+                android:id="@+id/Root"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:paddingStart="10dp"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Operation"
+                android:text="@string/root"
+                android:textColor="@color/Orange"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Square"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:paddingStart="10dp"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Operation"
+                android:text="@string/x_2"
+                android:textColor="@color/Orange"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/plus"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="wrap_content"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:paddingStart="10dp"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Operation"
+                android:text="@string/plus"
+                android:textColor="@color/Orange"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:ignore="UselessParent">
+
+            <Button
+                android:id="@+id/Seven"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/seven"
+                android:textColor="@color/Orange"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Eight"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/Eight"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Nine"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/nine"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Minus"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Operation"
+                android:text="@string/Minus"
+                android:textColor="@color/Orange"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:ignore="UselessParent">
+
+            <Button
+                android:id="@+id/Four"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:paddingStart="10dp"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/Four"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Five"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:paddingStart="10dp"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/five"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Six"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:paddingStart="10dp"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/Six"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/MM"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:paddingStart="10dp"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Operation"
+                android:text="@string/x"
+                android:textColor="@color/Orange"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:ignore="UselessParent">
+
+            <Button
+                android:id="@+id/One"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:paddingStart="10dp"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/One"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Two"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:paddingStart="10dp"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/two"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Three"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:paddingStart="10dp"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/three"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Divide"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:paddingStart="10dp"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Operation"
+                android:text="@string/Divide"
+                android:textColor="@color/Orange"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+        </TableRow>
+
+        <TableRow
+            style="?android:attr/buttonBarStyle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:ignore="UselessParent">
+
+            <Button
+                android:id="@+id/Pi"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/Pi"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Zero"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/zero"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Dot"
+                style="?android:attr/buttonBarButtonStyle"
+                android:keyboardNavigationCluster="true"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:paddingStart="10dp"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="#3C3A3A"
+                android:onClick="Number"
+                android:text="@string/Dot"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+
+            <Button
+                android:id="@+id/Equal"
+                style="?android:attr/buttonBarButtonStyle"
+                android:layout_width="30pt"
+                android:layout_height="30pt"
+                android:layout_marginEnd="1pt"
+                android:layout_weight="1"
+                android:backgroundTint="@color/Orange"
+                android:onClick="Operation"
+                android:paddingStart="10dp"
+                android:text="@string/equal"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                app:iconTint="@color/material_dynamic_neutral50"
+                tools:ignore="RtlSymmetry">
+
+            </Button>
+        </TableRow>
+    </TableLayout>
+</LinearLayout>
+
